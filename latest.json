@@ -1,0 +1,10 @@
+{
+  "version": "1.6.0",
+  "date": "2026-12-08 02:09",
+  "paquet": "paquets/AdemFitt-1.6.0.afp",
+  "sha256": "38f4d2f6f000bfe0e26e4acb5aa93494c30fa908fb60e672b5dabc4ff547c070",
+  "taille": 2666087,
+  "lanceur_min": "1.6.0",
+  "notes_fr": "Version 1.6.0 : utilisateurs et permissions, chambres, rabatteurs, annulations, caisse du jour, bénéfice par voyage, feuille du guide modifiable, application Android, mises à jour automatiques.",
+  "notes_ar": "النسخة 1.6.0 : المستخدمون والصلاحيات، الغرف، الوسطاء، الإلغاء والاسترجاع، الصندوق اليومي، ربح كل رحلة، تعديل ورقة المرشد، تطبيق Android، التحديث التلقائي."
+}
