@@ -1,10 +1,10 @@
 {
-  "version": "1.6.1",
-  "date": "2026-12-08 02:20",
-  "paquet": "paquets/AdemFitt-1.6.1.afp",
-  "sha256": "9c52b8260060929d4527e4f46fcb21d0509ebf1d7dad1aa7dc78b980fb12f5b2",
-  "taille": 2666535,
+  "version": "1.6.2",
+  "date": "2026-12-08 02:27",
+  "paquet": "paquets/AdemFitt-1.6.2.afp",
+  "sha256": "743ecab3133e13903a0a89c02a91f70b579f0715978c87319395178e70f2d8b5",
+  "taille": 2795359,
   "lanceur_min": "1.6.0",
-  "notes_fr": "Paramètres : la page défile maintenant sur les petits écrans (les cartes « Téléphones » et « Mises à jour » sont visibles).",
-  "notes_ar": "الإعدادات : الصفحة تتحرك الآن للأسفل في الشاشات الصغيرة (بطاقتا « الهواتف » و« التحديثات » تظهران)."
+  "notes_fr": "Mises à jour et photos : correction de l'erreur « CERTIFICATE_VERIFY_FAILED » sur certains PC. Paramètres : la page défile sur les petits écrans.",
+  "notes_ar": "التحديثات والصور : تصحيح خطأ « CERTIFICATE_VERIFY_FAILED » في بعض الحواسيب. الإعدادات : الصفحة تتحرك للأسفل في الشاشات الصغيرة."
 }
