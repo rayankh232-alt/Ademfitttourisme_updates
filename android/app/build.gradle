@@ -1,0 +1,28 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "dz.ademfitt.app"
+    compileSdk 34
+    defaultConfig {
+        applicationId "dz.ademfitt.app"
+        minSdk 24
+        targetSdk 34
+        // versionCode : augmenter de 1 à chaque nouvel APK (les téléphones affichent alors « mise à jour »)
+        versionCode 1
+        versionName "1.6.0"
+    }
+    buildTypes {
+        release {
+            // APK non signé ici : il est signé ensuite avec la clé de l'agence (gardée hors de ce dépôt public)
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation "androidx.core:core:1.13.1"
+}
