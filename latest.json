@@ -1,10 +1,10 @@
 {
-  "version": "1.6.4",
-  "date": "2026-12-09 20:32",
-  "paquet": "paquets/AdemFitt-1.6.4.afp",
-  "sha256": "8a953869da3bbce5f310c945aa643c5fc780dc7d45c3368595f5d3b08617de33",
-  "taille": 2802347,
+  "version": "1.6.5",
+  "date": "2026-12-09 20:54",
+  "paquet": "paquets/AdemFitt-1.6.5.afp",
+  "sha256": "ba140f9b091618e17ca182fce864fbfe425c271e9ddc7d1e7060542e83c9a3c7",
+  "taille": 2802379,
   "lanceur_min": "1.6.0",
-  "notes_fr": "Paiement par personne (chacun son payé/reste, aussi sur la feuille du guide) ; date de naissance inconnue acceptée (vide ou **/**/****).",
-  "notes_ar": "الدفع لكل شخص (لكل واحد ما دفعه والباقي عليه، وأيضًا في ورقة المرشد)؛ قبول تاريخ ميلاد غير معروف (فارغ أو **/**/****)."
+  "notes_fr": "Numéro de chambre retiré de la feuille du guide et de la saisie des réservations (le type de chambre reste).",
+  "notes_ar": "حذف رقم الغرفة من ورقة المرشد ومن تسجيل الحجز (نوع الغرفة باقٍ)."
 }
