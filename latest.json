@@ -1,10 +1,10 @@
 {
-  "version": "1.6.2",
-  "date": "2026-12-08 02:27",
-  "paquet": "paquets/AdemFitt-1.6.2.afp",
-  "sha256": "743ecab3133e13903a0a89c02a91f70b579f0715978c87319395178e70f2d8b5",
-  "taille": 2795359,
+  "version": "1.6.3",
+  "date": "2026-12-09 19:04",
+  "paquet": "paquets/AdemFitt-1.6.3.afp",
+  "sha256": "7536040a336ead22262531b967caaa72a6717409317526b6b1e7b9375abba8ee",
+  "taille": 2800431,
   "lanceur_min": "1.6.0",
-  "notes_fr": "Mises à jour et photos : correction de l'erreur « CERTIFICATE_VERIFY_FAILED » sur certains PC. Paramètres : la page défile sur les petits écrans.",
-  "notes_ar": "التحديثات والصور : تصحيح خطأ « CERTIFICATE_VERIFY_FAILED » في بعض الحواسيب. الإعدادات : الصفحة تتحرك للأسفل في الشاشات الصغيرة."
+  "notes_fr": "Application téléphone : nouveau design (icônes, cartes des départs, navigation, boutons plus grands).",
+  "notes_ar": "تطبيق الهاتف: تصميم جديد (أيقونات، بطاقات الرحلات، قائمة التنقل، أزرار أكبر وأسهل)."
 }
