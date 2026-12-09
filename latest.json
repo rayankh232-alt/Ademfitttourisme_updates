@@ -1,10 +1,10 @@
 {
-  "version": "1.6.3",
-  "date": "2026-12-09 19:04",
-  "paquet": "paquets/AdemFitt-1.6.3.afp",
-  "sha256": "7536040a336ead22262531b967caaa72a6717409317526b6b1e7b9375abba8ee",
-  "taille": 2800431,
+  "version": "1.6.4",
+  "date": "2026-12-09 20:32",
+  "paquet": "paquets/AdemFitt-1.6.4.afp",
+  "sha256": "8a953869da3bbce5f310c945aa643c5fc780dc7d45c3368595f5d3b08617de33",
+  "taille": 2802347,
   "lanceur_min": "1.6.0",
-  "notes_fr": "Application téléphone : nouveau design (icônes, cartes des départs, navigation, boutons plus grands).",
-  "notes_ar": "تطبيق الهاتف: تصميم جديد (أيقونات، بطاقات الرحلات، قائمة التنقل، أزرار أكبر وأسهل)."
+  "notes_fr": "Paiement par personne (chacun son payé/reste, aussi sur la feuille du guide) ; date de naissance inconnue acceptée (vide ou **/**/****).",
+  "notes_ar": "الدفع لكل شخص (لكل واحد ما دفعه والباقي عليه، وأيضًا في ورقة المرشد)؛ قبول تاريخ ميلاد غير معروف (فارغ أو **/**/****)."
 }
