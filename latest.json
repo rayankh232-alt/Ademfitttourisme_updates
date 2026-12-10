@@ -1,10 +1,10 @@
 {
-  "version": "2.0.1",
-  "date": "2026-12-10 12:52",
-  "paquet": "paquets/AdemFitt-2.0.1.afp",
-  "sha256": "3cefdc29991044824ef2d9f2f7b3ac98acc5e61b5347536727ce3c687f6d7961",
-  "taille": 3041470,
+  "version": "2.0.2",
+  "date": "2026-12-10 13:45",
+  "paquet": "paquets/AdemFitt-2.0.2.afp",
+  "sha256": "a2b4e00228c5cb84e5de167060bd134170cae475b757067ef0f505a80a9a2c81",
+  "taille": 3042410,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Application des téléphones au même style Bubble UI + Glassmorphism, avec thème clair / sombre (bouton en haut). Nécessite le Setup.exe 2.0 (une seule fois).",
-  "notes_ar": "تطبيق الهاتف بنفس تصميم الفقاعات والزجاج، مع مظهر فاتح وداكن (زر في الأعلى). يحتاج Setup.exe 2.0 (مرة واحدة فقط)."
+  "notes_fr": "Téléphones : correction de l'envoi de SMS (le message s'ouvre dans l'application SMS avec le texte). Nouvelle application Android (version 2) proposée sur les téléphones.",
+  "notes_ar": "الهاتف : إصلاح إرسال SMS (تُفتح الرسالة في تطبيق الرسائل مع النص). تطبيق أندرويد جديد (النسخة 2) يُقترح على الهواتف."
 }
