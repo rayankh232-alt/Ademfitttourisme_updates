@@ -8,8 +8,8 @@ android {
         minSdk 24
         targetSdk 34
         // versionCode : augmenter de 1 à chaque nouvel APK (les téléphones affichent alors « mise à jour »)
-        versionCode 1
-        versionName "1.6.0"
+        versionCode 2
+        versionName "2.0"
     }
     buildTypes {
         release {

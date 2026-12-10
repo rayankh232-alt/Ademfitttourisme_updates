@@ -324,12 +324,21 @@ public class MainActivity extends Activity {
                 return true;
             }
             try {
-                Intent i = sc.equals("tel") ? new Intent(Intent.ACTION_DIAL, u)
-                        : sc.equals("sms") || sc.equals("smsto") ? new Intent(Intent.ACTION_SENDTO, u)
-                        : new Intent(Intent.ACTION_VIEW, u);
-                if (sc.equals("sms") && u.getQueryParameter("body") != null) {
-                    i = new Intent(Intent.ACTION_SENDTO, Uri.parse("smsto:" + u.getSchemeSpecificPart().split("\\?")[0]));
-                    i.putExtra("sms_body", u.getQueryParameter("body"));
+                Intent i;
+                if (sc.equals("sms") || sc.equals("smsto")) {
+                    // « sms:0550…?body=… » est une adresse opaque : getQueryParameter() y lève une exception (corrigé v2)
+                    String reste = u.getEncodedSchemeSpecificPart();
+                    String num = reste, corps = null;
+                    int q = reste.indexOf('?');
+                    if (q >= 0) {
+                        num = reste.substring(0, q);
+                        for (String kv : reste.substring(q + 1).split("&"))
+                            if (kv.startsWith("body=")) corps = Uri.decode(kv.substring(5));
+                    }
+                    i = new Intent(Intent.ACTION_SENDTO, Uri.parse("smsto:" + Uri.decode(num)));
+                    if (corps != null) i.putExtra("sms_body", corps);
+                } else {
+                    i = sc.equals("tel") ? new Intent(Intent.ACTION_DIAL, u) : new Intent(Intent.ACTION_VIEW, u);
                 }
                 startActivity(i);
             } catch (Exception e) {
@@ -366,6 +375,19 @@ public class MainActivity extends Activity {
                 PackageInfo pi = getPackageManager().getPackageInfo(getPackageName(), 0);
                 return pi.versionCode;
             } catch (Exception e) { return 0; }
+        }
+
+        @JavascriptInterface
+        public void sms(String numero, String texte) {
+            runOnUiThread(() -> {
+                try {
+                    Intent i = new Intent(Intent.ACTION_SENDTO, Uri.parse("smsto:" + (numero == null ? "" : numero)));
+                    i.putExtra("sms_body", texte == null ? "" : texte);
+                    startActivity(i);
+                } catch (Exception e) {
+                    Toast.makeText(MainActivity.this, "Aucune application SMS", Toast.LENGTH_SHORT).show();
+                }
+            });
         }
 
         @JavascriptInterface
