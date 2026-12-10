@@ -1,10 +1,10 @@
 {
-  "version": "1.6.6",
-  "date": "2026-12-09 21:10",
-  "paquet": "paquets/AdemFitt-1.6.6.afp",
-  "sha256": "6f1c383011b8620543a07c292919971caa683f71f425ab66b08c504c13636741",
-  "taille": 2811587,
-  "lanceur_min": "1.6.0",
-  "notes_fr": "Nouveau : التسكين (répartition des chambres automatique + à la main + feuille à imprimer pour l'hôtel) ; sexe de chaque personne à la réservation.",
-  "notes_ar": "جديد: التسكين (توزيع الغرف تلقائيًا ويدويًا + ورقة للطباعة للفندق)؛ خانة رجل/امرأة في التسجيل."
+  "version": "2.0.0",
+  "date": "2026-12-10 12:44",
+  "paquet": "paquets/AdemFitt-2.0.0.afp",
+  "sha256": "dadd8a163c4a80ebe05aea316d3339ad6014aac0d5aa2b3d3c5ab4533134bf80",
+  "taille": 3039641,
+  "lanceur_min": "2.0.0",
+  "notes_fr": "Nouvelle interface PySide6 (Bubble UI + Glassmorphism), thème clair / sombre, arabe de droite à gauche, recherche générale, hébergement amélioré (glisser-déposer, n° de chambre de l'hôtel). IMPORTANT : nécessite le nouveau Setup.exe 2.0.0 (une seule fois).",
+  "notes_ar": "واجهة جديدة PySide6 (Bubble UI + Glassmorphism)، مظهر فاتح وداكن، العربية من اليمين لليسار، بحث عام، تسكين محسّن (سحب وإفلات، رقم غرفة الفندق). مهم : تحتاج Setup.exe 2.0.0 الجديد (مرة واحدة فقط)."
 }
