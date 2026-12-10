@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0",
-  "date": "2026-12-10 12:44",
-  "paquet": "paquets/AdemFitt-2.0.0.afp",
-  "sha256": "dadd8a163c4a80ebe05aea316d3339ad6014aac0d5aa2b3d3c5ab4533134bf80",
-  "taille": 3039641,
+  "version": "2.0.1",
+  "date": "2026-12-10 12:52",
+  "paquet": "paquets/AdemFitt-2.0.1.afp",
+  "sha256": "3cefdc29991044824ef2d9f2f7b3ac98acc5e61b5347536727ce3c687f6d7961",
+  "taille": 3041470,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Nouvelle interface PySide6 (Bubble UI + Glassmorphism), thème clair / sombre, arabe de droite à gauche, recherche générale, hébergement amélioré (glisser-déposer, n° de chambre de l'hôtel). IMPORTANT : nécessite le nouveau Setup.exe 2.0.0 (une seule fois).",
-  "notes_ar": "واجهة جديدة PySide6 (Bubble UI + Glassmorphism)، مظهر فاتح وداكن، العربية من اليمين لليسار، بحث عام، تسكين محسّن (سحب وإفلات، رقم غرفة الفندق). مهم : تحتاج Setup.exe 2.0.0 الجديد (مرة واحدة فقط)."
+  "notes_fr": "Application des téléphones au même style Bubble UI + Glassmorphism, avec thème clair / sombre (bouton en haut). Nécessite le Setup.exe 2.0 (une seule fois).",
+  "notes_ar": "تطبيق الهاتف بنفس تصميم الفقاعات والزجاج، مع مظهر فاتح وداكن (زر في الأعلى). يحتاج Setup.exe 2.0 (مرة واحدة فقط)."
 }
