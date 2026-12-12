@@ -1,10 +1,10 @@
 {
-  "version": "2.1.0",
-  "date": "2026-12-12 10:51",
-  "paquet": "paquets/AdemFitt-2.1.0.afp",
-  "sha256": "e0c81379bf9991a099fc92a7b9c7ce0bfced06f9da4e75fbb47c8d00594b98d9",
-  "taille": 3052573,
+  "version": "2.1.1",
+  "date": "2026-12-12 11:07",
+  "paquet": "paquets/AdemFitt-2.1.1.afp",
+  "sha256": "67a1f2360828b7f3db3ef54d8cc2f76c3ec8cdf4568f2c40b3135b264c4eb85a",
+  "taille": 3055473,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Nouveau : « ⇄ Reporter » — déplacer une réservation (ou quelques personnes) vers une autre date ou un autre voyage ; l'argent payé suit, le prix est recalculé. Aussi sur les téléphones.",
-  "notes_ar": "جديد : « ⇄ تأجيل » — نقل حجز (أو بعض الأشخاص) إلى تاريخ آخر أو رحلة أخرى ؛ المال المدفوع ينتقل معهم ويُعاد حساب السعر. متوفر أيضا في الهاتف."
+  "notes_fr": "Hébergement : regroupement par tranche d'âge (selon l'hébergement), 5 dans une chambre de 4 = 4 lits + 1 matelas, 6 = 3 + 3, bouton matelas / lit.",
+  "notes_ar": "التسكين : تجميع حسب الفئة العمرية (حسب التسكين)، 5 في غرفة رباعية = 4 أسرّة + ماطلة، 6 = 3 + 3، زر ماطلة / سرير."
 }
