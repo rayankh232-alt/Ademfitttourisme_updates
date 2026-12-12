@@ -1,10 +1,10 @@
 {
-  "version": "2.1.1",
-  "date": "2026-12-12 11:07",
-  "paquet": "paquets/AdemFitt-2.1.1.afp",
-  "sha256": "67a1f2360828b7f3db3ef54d8cc2f76c3ec8cdf4568f2c40b3135b264c4eb85a",
-  "taille": 3055473,
+  "version": "2.1.2",
+  "date": "2026-12-12 11:19",
+  "paquet": "paquets/AdemFitt-2.1.2.afp",
+  "sha256": "0a26eb1afd197683c2eabb4878d304b8cfee6b72dee7540adee450af2c7aa10f",
+  "taille": 3056457,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Hébergement : regroupement par tranche d'âge (selon l'hébergement), 5 dans une chambre de 4 = 4 lits + 1 matelas, 6 = 3 + 3, bouton matelas / lit.",
-  "notes_ar": "التسكين : تجميع حسب الفئة العمرية (حسب التسكين)، 5 في غرفة رباعية = 4 أسرّة + ماطلة، 6 = 3 + 3، زر ماطلة / سرير."
+  "notes_fr": "Feuille du guide : une famille / un groupe sur deux en couleur (rouge comme Word, ou autre couleur au choix). Groupes aussi colorés dans la liste des réservations.",
+  "notes_ar": "ورقة المرشد : المجموعات ملونة بالتناوب (أحمر مثل Word أو لون آخر حسب الاختيار). وكذلك في قائمة الحجوزات."
 }
