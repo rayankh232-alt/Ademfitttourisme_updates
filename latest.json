@@ -1,10 +1,10 @@
 {
-  "version": "2.0.2",
-  "date": "2026-12-10 13:45",
-  "paquet": "paquets/AdemFitt-2.0.2.afp",
-  "sha256": "a2b4e00228c5cb84e5de167060bd134170cae475b757067ef0f505a80a9a2c81",
-  "taille": 3042410,
+  "version": "2.1.0",
+  "date": "2026-12-12 10:51",
+  "paquet": "paquets/AdemFitt-2.1.0.afp",
+  "sha256": "e0c81379bf9991a099fc92a7b9c7ce0bfced06f9da4e75fbb47c8d00594b98d9",
+  "taille": 3052573,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Téléphones : correction de l'envoi de SMS (le message s'ouvre dans l'application SMS avec le texte). Nouvelle application Android (version 2) proposée sur les téléphones.",
-  "notes_ar": "الهاتف : إصلاح إرسال SMS (تُفتح الرسالة في تطبيق الرسائل مع النص). تطبيق أندرويد جديد (النسخة 2) يُقترح على الهواتف."
+  "notes_fr": "Nouveau : « ⇄ Reporter » — déplacer une réservation (ou quelques personnes) vers une autre date ou un autre voyage ; l'argent payé suit, le prix est recalculé. Aussi sur les téléphones.",
+  "notes_ar": "جديد : « ⇄ تأجيل » — نقل حجز (أو بعض الأشخاص) إلى تاريخ آخر أو رحلة أخرى ؛ المال المدفوع ينتقل معهم ويُعاد حساب السعر. متوفر أيضا في الهاتف."
 }
