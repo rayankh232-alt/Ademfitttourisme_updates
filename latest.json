@@ -1,10 +1,10 @@
 {
-  "version": "2.1.2",
-  "date": "2026-12-12 11:19",
-  "paquet": "paquets/AdemFitt-2.1.2.afp",
-  "sha256": "0a26eb1afd197683c2eabb4878d304b8cfee6b72dee7540adee450af2c7aa10f",
-  "taille": 3056457,
+  "version": "2.1.3",
+  "date": "2026-12-12 11:30",
+  "paquet": "paquets/AdemFitt-2.1.3.afp",
+  "sha256": "e50c4a1ae59ea413da35c0015a01671c067c1acb781acf45bf72ac0d9e09fa6a",
+  "taille": 3057556,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Feuille du guide : une famille / un groupe sur deux en couleur (rouge comme Word, ou autre couleur au choix). Groupes aussi colorés dans la liste des réservations.",
-  "notes_ar": "ورقة المرشد : المجموعات ملونة بالتناوب (أحمر مثل Word أو لون آخر حسب الاختيار). وكذلك في قائمة الحجوزات."
+  "notes_fr": "Hébergement : famille partagée = le père et la mère ensemble avec les moins de 18 ans, les 18 ans et plus dans une autre chambre. Feuille du guide : sans « total des avances ».",
+  "notes_ar": "التسكين : عند تقسيم العائلة الأب والأم معا مع الأولاد أقل من 18 سنة، ومن عمرهم 18 فما فوق في غرفة أخرى. ورقة المرشد : بدون مجموع التسبيق."
 }
