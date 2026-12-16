@@ -1,10 +1,10 @@
 {
-  "version": "2.1.3",
-  "date": "2026-12-12 11:30",
-  "paquet": "paquets/AdemFitt-2.1.3.afp",
-  "sha256": "e50c4a1ae59ea413da35c0015a01671c067c1acb781acf45bf72ac0d9e09fa6a",
-  "taille": 3057556,
+  "version": "2.1.4",
+  "date": "2026-12-16 23:45",
+  "paquet": "paquets/AdemFitt-2.1.4.afp",
+  "sha256": "d4d9bd76344853c267d5d750290970607ac3c905c7e543f743ae7d63f979e79f",
+  "taille": 3071513,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Hébergement : famille partagée = le père et la mère ensemble avec les moins de 18 ans, les 18 ans et plus dans une autre chambre. Feuille du guide : sans « total des avances ».",
-  "notes_ar": "التسكين : عند تقسيم العائلة الأب والأم معا مع الأولاد أقل من 18 سنة، ومن عمرهم 18 فما فوق في غرفة أخرى. ورقة المرشد : بدون مجموع التسبيق."
+  "notes_fr": "Enfants sur matelas = seulement les enfants gratuits. Versement par personne à l'inscription. Feuille du guide en A4 avec « selon l'hébergement » et export Word. Chambre « Autre » à écrire librement. La recherche d'un client ouvre son voyage. Bouton « Bus » : partage de la liste en 2 ou 3 bus, un guide par bus, familles ensemble.",
+  "notes_ar": "الماطلة للأطفال المجانيين فقط. خانة الدفعة لكل زبون عند التسجيل. ورقة المرشد بحجم A4 مع « حسب التسكين » وتصدير Word. نوع غرفة « أخرى » تكتبه كما تريد. البحث عن زبون يفتح رحلته. زر « الحافلات » : تقسيم القائمة على حافلتين أو ثلاث، لكل حافلة مرشدها، والعائلات معا."
 }
