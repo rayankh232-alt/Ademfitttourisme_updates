@@ -1,10 +1,10 @@
 {
-  "version": "2.1.4",
-  "date": "2026-12-16 23:45",
-  "paquet": "paquets/AdemFitt-2.1.4.afp",
-  "sha256": "d4d9bd76344853c267d5d750290970607ac3c905c7e543f743ae7d63f979e79f",
-  "taille": 3071513,
+  "version": "2.1.5",
+  "date": "2026-12-17 00:02",
+  "paquet": "paquets/AdemFitt-2.1.5.afp",
+  "sha256": "c903bf8fa1cbdfebf5df0e1ec31ec81ddff28b1657f1f93462286ab56c67ad39",
+  "taille": 3089304,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Enfants sur matelas = seulement les enfants gratuits. Versement par personne à l'inscription. Feuille du guide en A4 avec « selon l'hébergement » et export Word. Chambre « Autre » à écrire librement. La recherche d'un client ouvre son voyage. Bouton « Bus » : partage de la liste en 2 ou 3 bus, un guide par bus, familles ensemble.",
-  "notes_ar": "الماطلة للأطفال المجانيين فقط. خانة الدفعة لكل زبون عند التسجيل. ورقة المرشد بحجم A4 مع « حسب التسكين » وتصدير Word. نوع غرفة « أخرى » تكتبه كما تريد. البحث عن زبون يفتح رحلته. زر « الحافلات » : تقسيم القائمة على حافلتين أو ثلاث، لكل حافلة مرشدها، والعائلات معا."
+  "notes_fr": "Nouvelle page « Guides, bus, hôtels » : le guide du voyage y apparaît tout seul, comptes (il nous doit / on lui doit) avec toutes les opérations. Chaque dépense dit où est allé l'argent (guide, bus, hôtel, autre). Bouton « Coûts » dans la liste du voyage : bus (chauffeur, prix, avance), hôtel et bénéfice prévu du voyage.",
+  "notes_ar": "صفحة جديدة « مرشد، حافلة، فندق » : المرشد المعيَّن في الرحلة يظهر وحده، مع حساب كل واحد (مدين لنا / ندين له) وكل التعاملات. كل مصروف تختار إلى أين ذهب (مرشد، حافلة، فندق، أخرى). زر « التكاليف » في قائمة الرحلة : الحافلة (السائق، السعر، التسبيق) والفندق والربح المتوقع للرحلة."
 }
