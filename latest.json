@@ -1,10 +1,10 @@
 {
-  "version": "2.1.7",
-  "date": "2026-12-17 11:42",
-  "paquet": "paquets/AdemFitt-2.1.7.afp",
-  "sha256": "1f97e3c2afca4a4130a8bac83f8484a01c507b5c4acba66f5cc43aa8cef4528f",
-  "taille": 3098266,
+  "version": "2.1.8",
+  "date": "2026-12-17 12:36",
+  "paquet": "paquets/AdemFitt-2.1.8.afp",
+  "sha256": "738bc2423ccee35911bb0ffa6b1d3231ada2d4cf74efe3476eb0772aecadb444",
+  "taille": 3100684,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Feuille du guide : partage en 2 bus proposé quand la liste dépasse un bus ; ligne vide au milieu ni imprimée ni numérotée ; itinéraire lisible. (+ 2.1.6 : mots latins à l'endroit, logo et cases sur chaque page, totaux par bus, places de chaque bus, partage selon le trajet)",
-  "notes_ar": "ورقة المرشد : اقتراح التقسيم على حافلتين إذا كانت القائمة أكبر من الحافلة ؛ السطر الفارغ في الوسط لا يُطبع ؛ مسار الإقلاع مقروء. (+ 2.1.6 : الأماكن صحيحة، الشعار في كل صفحة، العدد والباقي لكل حافلة، مقاعد كل حافلة)"
+  "notes_fr": "Feuille du guide sur le téléphone : une feuille par bus (guide, voyageurs, reste, itinéraire), lecture, impression et modification.",
+  "notes_ar": "ورقة المرشد في الهاتف : ورقة لكل حافلة (المرشد، عدد المسافرين، الباقي، المسار)، قراءة وطباعة وتعديل."
 }
