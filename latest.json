@@ -1,10 +1,10 @@
 {
-  "version": "2.1.5",
-  "date": "2026-12-17 00:02",
-  "paquet": "paquets/AdemFitt-2.1.5.afp",
-  "sha256": "c903bf8fa1cbdfebf5df0e1ec31ec81ddff28b1657f1f93462286ab56c67ad39",
-  "taille": 3089304,
+  "version": "2.1.6",
+  "date": "2026-12-17 11:33",
+  "paquet": "paquets/AdemFitt-2.1.6.afp",
+  "sha256": "157816d9905115ac3641c3030bb90dd991adce9b07b753a5c3e3541314db7642",
+  "taille": 3096956,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Nouvelle page « Guides, bus, hôtels » : le guide du voyage y apparaît tout seul, comptes (il nous doit / on lui doit) avec toutes les opérations. Chaque dépense dit où est allé l'argent (guide, bus, hôtel, autre). Bouton « Coûts » dans la liste du voyage : bus (chauffeur, prix, avance), hôtel et bénéfice prévu du voyage.",
-  "notes_ar": "صفحة جديدة « مرشد، حافلة، فندق » : المرشد المعيَّن في الرحلة يظهر وحده، مع حساب كل واحد (مدين لنا / ندين له) وكل التعاملات. كل مصروف تختار إلى أين ذهب (مرشد، حافلة، فندق، أخرى). زر « التكاليف » في قائمة الرحلة : الحافلة (السائق، السعر، التسبيق) والفندق والربح المتوقع للرحلة."
+  "notes_fr": "Feuille du guide : mots latins à l'endroit, logo et cases sur chaque page, totaux et itinéraire par bus ; places de chaque bus (grand/petit) ; partage selon le trajet ; toutes les feuilles des bus dans un seul Word.",
+  "notes_ar": "ورقة المرشد : أسماء الأماكن صحيحة، الشعار والخانات في كل صفحة، العدد والباقي والمسار لكل حافلة ؛ مقاعد كل حافلة (كبيرة/صغيرة) ؛ التقسيم حسب المسار ؛ كل أوراق الحافلات في ملف Word واحد."
 }
