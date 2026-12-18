@@ -1,10 +1,10 @@
 {
-  "version": "2.1.8",
-  "date": "2026-12-17 12:36",
-  "paquet": "paquets/AdemFitt-2.1.8.afp",
-  "sha256": "738bc2423ccee35911bb0ffa6b1d3231ada2d4cf74efe3476eb0772aecadb444",
-  "taille": 3100684,
+  "version": "2.1.9",
+  "date": "2026-12-18 17:25",
+  "paquet": "paquets/AdemFitt-2.1.9.afp",
+  "sha256": "c3209f74fa71812d5cf658b511dc48eb8584a9fa60d9add77921e116dae81d04",
+  "taille": 3105285,
   "lanceur_min": "2.0.0",
-  "notes_fr": "Feuille du guide sur le téléphone : une feuille par bus (guide, voyageurs, reste, itinéraire), lecture, impression et modification.",
-  "notes_ar": "ورقة المرشد في الهاتف : ورقة لكل حافلة (المرشد، عدد المسافرين، الباقي، المسار)، قراءة وطباعة وتعديل."
+  "notes_fr": "Hébergement : feuille comme la fiche Word (single / A2 couple / A2 Séparée / A3 / A4 / Suite), enfants gratuits en rouge avec l'âge (ماطلة ou lit), chambre du staff automatique, vérification avant l'impression.",
+  "notes_ar": "التسكين : الورقة مثل ورقة Word (single / A2 couple / A2 Séparée / A3 / A4 / Suite)، الطفل المجاني بالأحمر مع عمره (ماطلة أو سرير)، غرفة الطاقم تلقائيا، التصحيح قبل الطباعة."
 }
